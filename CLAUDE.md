@@ -15,10 +15,11 @@ This is my standing playbook. Read it at the start of every session.
 - Use the same exercise name across all four folders, like `01-site-logs`.
 - One exercise moves through the folders in order: brief, plan, build, report.
 - Follow `reference/naming-conventions.md` for project, file and folder names, dates and commit messages.
+- Whenever a brief, plan or report is added or changed, update `PROJECTS.md` to match.
 
 ## When I paste a brief
 
-1. Save it in `briefs/` using the naming conventions.
+1. Save it in `briefs/` using the naming conventions. Name it from the client and topic, like `01-northgate-site-logs`. If the client isn't clear, ask me.
 2. Draft the plan in `plans/` using `reference/delivery-checklist.md`.
 3. List assumptions and questions for Moe at the top of the plan.
 4. Stop and wait for my review before building anything.

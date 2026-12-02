@@ -31,6 +31,8 @@ This is my standing playbook. Read it at the start of every session.
 
 Follow `reference/delivery-checklist.md` for all plans. It is the editable master copy of the delivery checklist (source: `reference/Icefield_AI_Delivery_Checklist.pdf`). The same PDF also gives `reference/first-90-days.md` and `reference/eos-delivery-team.md`. Those are reference only, not plan rules.
 
+Every plan starts from the task list in `reference/project-task-template.md`. Include every phase and task, adapted to the project. If a task does not apply, say why.
+
 Every plan should include these:
 
 1. **Questions back to the founder first.** List what must be answered before work starts.

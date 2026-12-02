@@ -16,7 +16,7 @@ This is my standing playbook. Read it at the start of every session.
 - Each project folder has `briefs/`, `plans/`, `builds/` and `reports/` inside.
 - One project moves through its folders in order: brief, plan, build, report.
 - Follow `reference/naming-conventions.md` for project, file and folder names, dates and commit messages.
-- Whenever a brief, plan or report is added or changed, update `PROJECTS.md` to match.
+- Whenever a brief, plan or report is added or changed, update `PROJECTS.md` to match. Whenever `PROJECTS.md` changes, update its delivery timeline too, using the start date, milestones and end date from each plan.
 
 ## When I paste a brief
 
@@ -24,7 +24,7 @@ This is my standing playbook. Read it at the start of every session.
 2. Save the brief in the project's `briefs/` using the naming conventions.
 3. Draft the plan in the project's `plans/` using `reference/delivery-checklist.md`.
 4. List assumptions and questions for Moe at the top of the plan.
-5. Update `PROJECTS.md`.
+5. Update `PROJECTS.md`, including its delivery timeline.
 6. Stop and wait for my review before building anything.
 
 ## My delivery standards

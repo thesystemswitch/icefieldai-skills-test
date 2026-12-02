@@ -16,6 +16,13 @@ This is my standing playbook. Read it at the start of every session.
 - One exercise moves through the folders in order: brief, plan, build, report.
 - Follow `reference/naming-conventions.md` for project, file and folder names, dates and commit messages.
 
+## When I paste a brief
+
+1. Save it in `briefs/` using the naming conventions.
+2. Draft the plan in `plans/` using `reference/delivery-checklist.md`.
+3. List assumptions and questions for Moe at the top of the plan.
+4. Stop and wait for my review before building anything.
+
 ## My delivery standards
 
 Follow `reference/delivery-checklist.md` for all plans. It is the editable master copy of the delivery checklist (source: `reference/Icefield_AI_Delivery_Checklist.pdf`). The same PDF also gives `reference/first-90-days.md` and `reference/eos-delivery-team.md`. Those are reference only, not plan rules.

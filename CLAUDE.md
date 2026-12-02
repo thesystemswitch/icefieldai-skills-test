@@ -27,6 +27,17 @@ This is my standing playbook. Read it at the start of every session.
 5. Update `PROJECTS.md`, including its delivery timeline.
 6. Stop and wait for my review before building anything.
 
+## Decision Log
+
+- Whenever you spot a decision that belongs in the Decision Log, stop and ask me: "Log this decision?"
+- If I say yes, draft the entry ready to paste, with these fields:
+  - **Decision needed**
+  - **Client**
+  - **Project**
+  - **Recommendation**
+  - **Due by** (`YYYY-MM-DD`)
+- Every entry must have at least Client and Project. If either is unclear, ask me before drafting.
+
 ## My delivery standards
 
 Follow `reference/delivery-checklist.md` for all plans. It is the editable master copy of the delivery checklist (source: `reference/Icefield_AI_Delivery_Checklist.pdf`). The same PDF also gives `reference/first-90-days.md` and `reference/eos-delivery-team.md`. Those are reference only, not plan rules.

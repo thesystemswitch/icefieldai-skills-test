@@ -14,6 +14,7 @@ This is my standing playbook. Read it at the start of every session.
 - Briefs go in `briefs/`, plans in `plans/`, builds in `builds/`, reports in `reports/`.
 - Use the same exercise name across all four folders, like `01-site-logs`.
 - One exercise moves through the folders in order: brief, plan, build, report.
+- Follow `reference/naming-conventions.md` for project, file and folder names, dates and commit messages.
 
 ## My delivery standards
 

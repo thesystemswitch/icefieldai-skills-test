@@ -1,0 +1,35 @@
+# CLAUDE.md
+
+This is my standing playbook. Read it at the start of every session.
+
+## Context
+
+- This is a live skills test for Icefield AI, for an Operations Manager, AI Services role.
+- The agency is an AI automation agency in Edmonton. Its clients are construction companies.
+- Moe is the founder. Moe owns client contact and writes the brief.
+- I run internal delivery with the team.
+
+## How we work
+
+- Briefs go in `briefs/`, plans in `plans/`, builds in `builds/`, reports in `reports/`.
+- Use the same exercise name across all four folders, like `01-site-logs`.
+- One exercise moves through the folders in order: brief, plan, build, report.
+
+## My delivery standards
+
+Follow `reference/delivery-checklist.md` for all plans. It is the editable master copy of the delivery checklist (source: `reference/Icefield_AI_Delivery_Checklist.pdf`). The same PDF also gives `reference/first-90-days.md` and `reference/eos-delivery-team.md`. Those are reference only, not plan rules.
+
+Every plan should include these:
+
+1. **Questions back to the founder first.** List what must be answered before work starts.
+2. **Hour estimates with an owner per task.** No task without both.
+3. **Capacity checked before dates.** Compare planned hours with each person's real availability. Name the bottleneck.
+4. **Stage gates.** Each gate has a date, pass criteria and a sign-off owner.
+5. **Red/amber/green status in weekly reports.** Include hours used vs budget, top risks and decisions needed.
+6. **End-to-end QA before handoff.** Test the full path from user input to final output, including failure cases.
+
+## Rules
+
+- **Safety and compliance data never comes from AI interpretation.** It comes from structured inputs, such as checkboxes or required fields. AI may summarise it but never decides it.
+- **Flag assumptions clearly.** Label them as assumptions and link them to a question for the founder where possible.
+- **Write in plain language.** Use short sentences. Do not use em dashes.

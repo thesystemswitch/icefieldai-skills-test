@@ -20,23 +20,28 @@ This is my standing playbook. Read it at the start of every session.
 
 ## When I paste a brief
 
-1. Create the project folder, named from the client and topic, like `01-northgate-site-logs/`, with `briefs/`, `plans/`, `builds/` and `reports/` inside. If the client isn't clear, ask me.
+1. Create the project folder as set out in "How we work". If the client isn't clear, ask me.
 2. Save the brief in the project's `briefs/` using the naming conventions.
-3. Draft the plan in the project's `plans/` using `reference/delivery-checklist.md`.
+3. Draft the plan in the project's `plans/`, following "My delivery standards" below.
 4. List assumptions and questions for Moe at the top of the plan.
 5. Update `PROJECTS.md`, including its delivery timeline.
 6. Stop and wait for my review before building anything.
 
 ## Decision Log
 
+- The Decision Log lives in SharePoint, not in this repo. I paste entries into it by hand.
 - Whenever you spot a decision that belongs in the Decision Log, stop and ask me: "Log this decision?"
-- If I say yes, draft the entry ready to paste, with these fields:
-  - **Decision needed**
-  - **Client**
-  - **Project**
-  - **Recommendation**
-  - **Due by** (`YYYY-MM-DD`)
+- If I say yes, draft the entry ready to paste into SharePoint. Put it in a plain-text code block, one field per line, with no markdown formatting inside. Use the fields in the order shown in the example. Write Due by as `YYYY-MM-DD`.
 - Every entry must have at least Client and Project. If either is unclear, ask me before drafting.
+
+  ```text
+  Decision needed: Approve the site log form fields
+  Client: Northgate
+  Project: 01-northgate-site-logs
+  Recommendation: Approve the draft list of fields
+  Decision maker: Moe
+  Due by: 2026-12-09
+  ```
 
 ## My delivery standards
 

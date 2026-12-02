@@ -2,7 +2,8 @@
 
 ## Repo layout
 
-- `CLAUDE.md`, `PROJECTS.md` and `reference/` stay at the top level.
+- `CLAUDE.md`, `PROJECTS.md`, `reference/` and `reports/` stay at the top level.
+- The top-level `reports/` folder holds the weekly report to Moe across all projects.
 - Each project gets its own top-level folder, named with the project name.
 - Each project folder has four folders inside: `briefs/`, `plans/`, `builds/` and `reports/`.
 
@@ -10,6 +11,7 @@
 CLAUDE.md
 PROJECTS.md
 reference/
+reports/
 01-northgate-site-logs/
   briefs/
   plans/
@@ -35,6 +37,10 @@ File names keep the project name, so a file is still clear when it is shared on 
 | Plan | `<project>/plans/<project>.md` | `01-northgate-site-logs/plans/01-northgate-site-logs.md` |
 | Build | `<project>/builds/` (build files go inside) | `01-northgate-site-logs/builds/` |
 | Report | `<project>/reports/<project>-<type>-<date>.md` | `01-northgate-site-logs/reports/01-northgate-site-logs-status-2026-12-04.md` |
+| Project status (weekly) | `<project>/reports/<project>-status-<date>.md` | `01-northgate-site-logs/reports/01-northgate-site-logs-status-2026-12-04.md` |
+| Weekly report to Moe | `reports/weekly-report-<date>.md` | `reports/weekly-report-2026-12-04.md` |
+
+Weekly reports use the Friday date.
 
 ## Dates
 

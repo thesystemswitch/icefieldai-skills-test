@@ -11,9 +11,11 @@ This is my standing playbook. Read it at the start of every session.
 
 ## How we work
 
-- `CLAUDE.md`, `PROJECTS.md` and `reference/` stay at the top level.
+- `CLAUDE.md`, `PROJECTS.md`, `reference/` and `reports/` stay at the top level.
 - Each project gets its own folder named from the client and topic, like `01-northgate-site-logs/`.
 - Each project folder has `briefs/`, `plans/`, `builds/` and `reports/` inside.
+- Each project's weekly status goes in its own `reports/` folder. Use `reference/project-status-template.md`.
+- The Friday weekly report to Moe goes in the top-level `reports/` folder. Use `reference/weekly-report-template.md`.
 - One project moves through its folders in order: brief, plan, build, report.
 - Follow `reference/naming-conventions.md` for project, file and folder names, dates and commit messages.
 - Whenever a brief, plan or report is added or changed, update `PROJECTS.md` to match. Whenever `PROJECTS.md` changes, update its delivery timeline too, using the start date, milestones and end date from each plan.
@@ -57,7 +59,7 @@ Every plan should include these:
 2. **Hour estimates with an owner per task.** No task without both.
 3. **Capacity checked before dates.** Compare planned hours with each person's real availability. Name the bottleneck.
 4. **Stage gates.** Each gate has a date, pass criteria and a sign-off owner.
-5. **Red/amber/green status in weekly reports.** Include hours used vs budget, top risks and decisions needed.
+5. **Red/amber/green status in weekly reports.** Include hours used vs budget, top risks and decisions needed. Use the two report templates in `reference/`.
 6. **End-to-end QA before handoff.** Test the full path from user input to final output, including failure cases.
 
 ## Rules

@@ -34,6 +34,7 @@ This is my standing playbook. Read it at the start of every session.
 - Whenever you spot a decision that belongs in the Decision Log, stop and ask me: "Log this decision?"
 - If I say yes, draft the entry ready to paste into SharePoint. Put it in a plain-text code block, one field per line, with no markdown formatting inside. Use the fields in the order shown in the example. Write Due by as `YYYY-MM-DD`.
 - Every entry must have at least Client and Project. If either is unclear, ask me before drafting.
+- For internal decisions, use Client: Icefield (internal) and Project: Delivery operations.
 
   ```text
   Decision needed: Approve the site log form fields
